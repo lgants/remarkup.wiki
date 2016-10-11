@@ -1,1 +1,0 @@
-Please be aware that this repo is a work in progress; it was intended to help me experiment with, and thereby improve my understanding of, various technologies. Moreover, it was build out over a long span of time when I was unable to devote much energy to it because of other professional development commitments. 
